@@ -108,32 +108,16 @@
   <section class="hero">
     <div class="wrap">
       <h1>Open Science with AI</h1>
-      <p class="lead">
-        I am making the code, configurations, and measurements from earlier papers
-        easier to inspect and reuse. Some of these experiments predate their public
-        repositories, and part of the original setup no longer survives.
-      </p>
+      <p class="lead">I started this project to make it easier to inspect and rerun experiments from my earlier papers. I went back to the code, logs, configurations, and measurements I still had. In some cases, those files were enough to regenerate a figure. In others, I had to rebuild part of the setup first.</p>
     </div>
   </section>
 
   <section class="artifact-method" aria-labelledby="method-title">
     <div class="wrap">
       <div class="prose">
-        <h2 id="method-title">How I use AI in this work</h2>
-        <p>
-          I start with the papers and the files that survived: source archives, logs,
-          configuration files, and measurements. AI helps me trace how those pieces
-          fit together, reconstruct missing scripts, adapt older dependencies, and
-          document the steps a reader can run today. The repositories describe where
-          I used that assistance and what changed.
-        </p>
-        <p>
-          The archived evidence determines what I can claim. When a record survives,
-          I use it to check regenerated figures or compare new runs. When a seed,
-          implementation detail, or part of the environment is missing, I document
-          the gap and describe what the reconstruction can verify. Each package
-          links to its evidence, instructions, and any errata.
-        </p>
+        <h2 id="method-title">How I use AI</h2>
+        <p>I use AI to help read old code, reconstruct missing scripts, and get experiments running again. In SDEFIX, for example, I recovered the controller and measurements and used AI to help rebuild the collector and traffic scripts. I also used it to help port the reconstruction to Python 3 and OS-Ken.</p>
+        <p>Each repository explains what I recovered, where I used AI, and which results I could check against the archive. When a seed or part of the setup is missing, I record what is missing and how it affects the comparison. The project pages link to the code, archived data, run instructions, and errata.</p>
       </div>
     </div>
   </section>
@@ -150,11 +134,7 @@
           <p class="venue">IC2E 2021 · IEEE International Conference on Cloud Engineering</p>
           <h3><a href="/projects/OS-AI/ic2e-2021/">Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing</a></h3>
           <p class="authors">Luis Augusto Dias Knob, Francescomaria Faticanti, Tiago Ferreto, Domenico Siracusa</p>
-          <p class="summary">
-            FluidC partitions the edge network and places one container registry per
-            community. The artifact compares that placement with a uniform random
-            baseline across GARR and synthetic topologies.
-          </p>
+          <p class="summary">FluidC partitions the edge network and places one container registry per community. The artifact compares that placement with a uniform random baseline across GARR and synthetic topologies.</p>
           <ul class="card-links">
             <li><a href="https://github.com/luisdknob/fluidc-registry-placement">Code</a></li>
             <li><a href="/projects/OS-AI/ic2e-2021/">Reproduction</a></li>
@@ -166,11 +146,7 @@
           <p class="venue">ISCC 2021 · IEEE Symposium on Computers and Communications</p>
           <h3><a href="/projects/OS-AI/iscc-2021/">Improving Container Deployment in Edge Computing Using the Infrastructure Aware Scheduling Algorithm</a></h3>
           <p class="authors">Luis Augusto Dias Knob, Carlos Henrique Kayser, Tiago Ferreto</p>
-          <p class="summary">
-            Infrastructure Aware scores candidate nodes by download queue and available
-            bandwidth. It is compared with Kube-scheduler, Image Locality, and Layer
-            Locality on a 197-node topology with 1,250 application replicas.
-          </p>
+          <p class="summary">Infrastructure Aware scores candidate nodes by download queue and available bandwidth. It is compared with Kube-scheduler, Image Locality, and Layer Locality on a 197-node topology with 1,250 application replicas.</p>
           <ul class="card-links">
             <li><a href="https://github.com/luisdknob/infrastructure-aware-edge-scheduling">Code</a></li>
             <li><a href="/projects/OS-AI/iscc-2021/">Reproduction</a></li>
@@ -182,10 +158,7 @@
           <p class="venue">UCC 2021 · IEEE/ACM International Conference on Utility and Cloud Computing</p>
           <h3><a href="/projects/OS-AI/ucc-2021/">Enforcing Deployment Latency SLA in Edge Infrastructures through Multi-objective Genetic Scheduler</a></h3>
           <p class="authors">Luis Augusto Dias Knob, Carlos Henrique Kayser, Paulo Silas Severo de Souza, Tiago Ferreto</p>
-          <p class="summary">
-            DLSLA is a multi-objective genetic scheduler that chooses an edge node and can
-            reorder its download queue to meet an application's deployment deadline.
-          </p>
+          <p class="summary">DLSLA is a multi-objective genetic scheduler that chooses an edge node and can reorder its download queue to meet an application's deployment deadline.</p>
           <ul class="card-links">
             <li><a href="https://github.com/luisdknob/dlsla-edge-scheduling">Code</a></li>
             <li><a href="/projects/OS-AI/ucc-2021/">Reproduction</a></li>
@@ -197,10 +170,7 @@
           <p class="venue">IM 2015 · IFIP/IEEE International Symposium on Integrated Network Management</p>
           <h3><a href="/projects/OS-AI/im-2015-scada/">Capitalizing on SDN-Based SCADA Systems: An Anti-Eavesdropping Case-Study</a></h3>
           <p class="authors">Eduardo Germano da Silva, Luis Augusto Dias Knob, Juliano Araujo Wickboldt, Luciano Paschoal Gaspary, Lisandro Zambenedetti Granville, Alberto Schaeffer-Filho</p>
-          <p class="summary">
-            A POX controller rotates routes between SCADA devices to reduce the share of
-            each substation’s traffic visible on any one monitored link.
-          </p>
+          <p class="summary">A POX controller rotates routes between SCADA devices to reduce the share of each substation’s traffic visible on any one monitored link.</p>
           <ul class="card-links">
             <li><a href="https://github.com/luisdknob/sdn-scada-multipath">Code</a></li>
             <li><a href="/projects/OS-AI/im-2015-scada/">Reproduction</a></li>
@@ -211,10 +181,7 @@
           <p class="venue">NOMS 2016 · ISCC 2017</p>
           <h3><a href="/projects/OS-AI/sdefix/">SDEFIX: Elephant-flow detection and mitigation</a></h3>
           <p class="authors">Luis Augusto Dias Knob, Rafael Pereira Esteves, Lisandro Zambenedetti Granville, Liane Margarida Rockenbach Tarouco</p>
-          <p class="summary">
-            Archived measurements and reconstructed Mininet experiments for identifying
-            and rerouting large flows at software-defined Internet exchange points.
-          </p>
+          <p class="summary">Archived measurements and reconstructed Mininet experiments for identifying and rerouting large flows at software-defined Internet exchange points.</p>
           <ul class="card-links">
             <li><a href="https://github.com/luisdknob/sdefix">Code</a></li>
             <li><a href="/projects/OS-AI/sdefix/">Reproduction</a></li>

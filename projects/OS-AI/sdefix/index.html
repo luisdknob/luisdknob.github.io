@@ -60,12 +60,7 @@
 
     <div class="prose">
       <h2>Overview</h2>
-      <p>
-        SDEFIX studies how to identify large traffic flows at software-defined Internet
-        exchange points and reduce their impact by rerouting them. The NOMS paper
-        examines flow identification using sFlow and OpenFlow. The ISCC paper evaluates
-        how choosing an alternative path redistributes traffic.
-      </p>
+      <p>SDEFIX studies how to identify large traffic flows at software-defined Internet exchange points and reduce their impact by rerouting them. The NOMS paper examines flow identification using sFlow and OpenFlow. The ISCC paper evaluates how choosing an alternative path redistributes traffic.</p>
 
       <h2>Papers</h2>
       <ul>
@@ -74,27 +69,11 @@
       </ul>
 
       <h2>What survived and what was reconstructed</h2>
-      <p>
-        The repository includes the recovered OpenFlow controller and original measurement
-        files, with checksums. The original dashboard and traffic scripts were unavailable.
-        I used AI to help reconstruct the collector, flow-identification and rerouting
-        code, and Mininet experiment runners. AI also helped port the reconstruction to
-        Python 3 and OS-Ken.
-      </p>
-      <p>
-        The archived files document the original measurements. New runs check flow-path
-        coverage and traffic redistribution under the reconstructed workloads. Timing
-        and resource use depend on the environment. The errata record corrections to
-        the reported traffic rate and repetition counts.
-      </p>
+      <p>The repository includes the recovered OpenFlow controller and original measurement files, with checksums. The original dashboard and traffic scripts were unavailable. I used AI to help reconstruct the collector, flow-identification and rerouting code, and Mininet experiment runners. AI also helped port the reconstruction to Python 3 and OS-Ken.</p>
+      <p>The archived files document the original measurements. New runs check flow-path coverage and traffic redistribution under the reconstructed workloads. Timing and resource use depend on the environment. The errata record corrections to the reported traffic rate and repetition counts.</p>
 
       <h2 id="reproduce">Reproduce</h2>
-      <p>
-        The <a href="https://github.com/luisdknob/sdefix/blob/main/RUNBOOK.md">Ryu runbook</a>
-        uses the paper-era stack. The <a href="https://github.com/luisdknob/sdefix/blob/os-ken/RUNBOOK.md">OS-Ken runbook</a>
-        covers the Python 3 port. The <a href="https://github.com/luisdknob/sdefix/blob/main/results/README.md">experiment index</a>
-        explains what each runner checks and points to the archived measurements.
-      </p>
+      <p>The <a href="https://github.com/luisdknob/sdefix/blob/main/RUNBOOK.md">Ryu runbook</a> uses the paper-era stack. The <a href="https://github.com/luisdknob/sdefix/blob/os-ken/RUNBOOK.md">OS-Ken runbook</a> covers the Python 3 port. The <a href="https://github.com/luisdknob/sdefix/blob/main/results/README.md">experiment index</a> explains what each runner checks and points to the archived measurements.</p>
     </div>
   </div>
 </main>
