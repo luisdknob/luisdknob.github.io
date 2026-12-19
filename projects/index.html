@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reproducible Research Artifacts — Luis Augusto Dias Knob</title>
+<meta name="description" content="Source code, datasets, and reproduction packages for peer-reviewed papers on edge computing, container scheduling, and SDN-based SCADA security.">
+<link rel="canonical" href="https://luisdknob.github.io/projects/">
+<meta name="author" content="Luis Augusto Dias Knob">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Luis Augusto Dias Knob">
+<meta property="og:title" content="Reproducible Research Artifacts — Luis Augusto Dias Knob">
+<meta property="og:description" content="Source code, datasets, and reproduction packages for peer-reviewed papers on edge computing, container scheduling, and SDN-based SCADA security.">
+<meta property="og:url" content="https://luisdknob.github.io/projects/">
+<meta property="og:image" content="https://luisdknob.github.io/assets/og/index.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reproducible Research Artifacts — Luis Augusto Dias Knob">
+<meta name="twitter:description" content="Source code, datasets, and reproduction packages for peer-reviewed papers on edge computing, container scheduling, and SDN-based SCADA security.">
+<meta name="twitter:image" content="https://luisdknob.github.io/assets/og/index.png">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="/assets/artifacts.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Reproducible Research Artifacts — Luis Augusto Dias Knob",
+  "url": "https://luisdknob.github.io/projects/",
+  "description": "Source code, datasets, and reproduction packages for peer-reviewed papers on edge computing, container scheduling, and SDN-based SCADA security.",
+  "about": {
+    "@type": "Person",
+    "name": "Luis Augusto Dias Knob",
+    "jobTitle": "Researcher",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Fondazione Bruno Kessler"
+    },
+    "url": "https://luisdknob.github.io/",
+    "sameAs": [
+      "https://github.com/luisdknob",
+      "https://orcid.org/0000-0001-7291-7780",
+      "https://daisy.fbk.eu/people/luis-augusto-dias-knob"
+    ]
+  },
+  "hasPart": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "fluidc-registry-placement",
+      "description": "ContainerSim experiments for the IC2E 2021 paper on community-based placement of container registries on edge networks.",
+      "codeRepository": "https://github.com/luisdknob/fluidc-registry-placement",
+      "programmingLanguage": "Python",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "infrastructure-aware-edge-scheduling",
+      "description": "ContainerSim experiments for the ISCC 2021 paper on Infrastructure Aware container scheduling for edge computing.",
+      "codeRepository": "https://github.com/luisdknob/infrastructure-aware-edge-scheduling",
+      "programmingLanguage": "Python",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "dlsla-edge-scheduling",
+      "description": "ContainerSim experiments for the UCC 2021 paper on a multi-objective genetic scheduler for deployment latency SLAs.",
+      "codeRepository": "https://github.com/luisdknob/dlsla-edge-scheduling",
+      "programmingLanguage": "Python",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "sdn-scada-multipath",
+      "description": "POX multipath controller and Mininet/Modbus-TCP testbed for the IM 2015 paper on SDN-based SCADA anti-eavesdropping.",
+      "codeRepository": "https://github.com/luisdknob/sdn-scada-multipath",
+      "programmingLanguage": ["Python", "Shell"]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Luis Augusto Dias Knob</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/projects/" aria-current="page">Artifacts</a>
+      <a href="/#about">About</a>
+      <a href="https://github.com/luisdknob">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Research artifacts</p>
+      <h1>Code and data behind the papers</h1>
+      <p class="lead">
+        Source code and reproduction notes for papers on edge computing, container
+        scheduling, and network security. The project pages explain what was archived,
+        how to run the available experiments, and where the reconstruction differs
+        from the original setup.
+      </p>
+    </div>
+  </section>
+
+  <section class="artifacts" aria-labelledby="artifacts-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="artifacts-title">Artifacts</h2>
+        <span>4 packages · 2015–2021</span>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <p class="venue">IC2E 2021 · IEEE International Conference on Cloud Engineering</p>
+          <h3><a href="/projects/ic2e-2021/">Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing</a></h3>
+          <p class="authors">Luis Augusto Dias Knob, Francescomaria Faticanti, Tiago Ferreto, Domenico Siracusa</p>
+          <p class="summary">
+            FluidC partitions the edge network and places one container registry per
+            community. The artifact compares that placement with a uniform random
+            baseline across GARR and synthetic topologies.
+          </p>
+          <ul class="card-links">
+            <li><a href="https://github.com/luisdknob/fluidc-registry-placement">Code</a></li>
+            <li><a href="/projects/ic2e-2021/">Reproduction</a></li>
+            <li><a href="https://doi.org/10.1109/IC2E52221.2021.00029">Paper</a></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="venue">ISCC 2021 · IEEE Symposium on Computers and Communications</p>
+          <h3><a href="/projects/iscc-2021/">Improving Container Deployment in Edge Computing Using the Infrastructure Aware Scheduling Algorithm</a></h3>
+          <p class="authors">Luis Augusto Dias Knob, Carlos Henrique Kayser, Tiago Ferreto</p>
+          <p class="summary">
+            Infrastructure Aware scores candidate nodes by download queue and available
+            bandwidth. It is compared with Kube-scheduler, Image Locality, and Layer
+            Locality on a 197-node topology with 1,250 application replicas.
+          </p>
+          <ul class="card-links">
+            <li><a href="https://github.com/luisdknob/infrastructure-aware-edge-scheduling">Code</a></li>
+            <li><a href="/projects/iscc-2021/">Reproduction</a></li>
+            <li><a href="https://doi.org/10.1109/ISCC53001.2021.9631490">Paper</a></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="venue">UCC 2021 · IEEE/ACM International Conference on Utility and Cloud Computing</p>
+          <h3><a href="/projects/ucc-2021/">Enforcing Deployment Latency SLA in Edge Infrastructures through Multi-objective Genetic Scheduler</a></h3>
+          <p class="authors">Luis Augusto Dias Knob, Carlos Henrique Kayser, Paulo Silas Severo de Souza, Tiago Ferreto</p>
+          <p class="summary">
+            DLSLA is a multi-objective genetic scheduler that chooses an edge node and can
+            reorder its download queue to meet an application's deployment deadline.
+          </p>
+          <ul class="card-links">
+            <li><a href="https://github.com/luisdknob/dlsla-edge-scheduling">Code</a></li>
+            <li><a href="/projects/ucc-2021/">Reproduction</a></li>
+            <li><a href="https://doi.org/10.1145/3468737.3494100">Paper</a></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="venue">IM 2015 · IFIP/IEEE International Symposium on Integrated Network Management</p>
+          <h3><a href="/projects/im-2015-scada/">Capitalizing on SDN-Based SCADA Systems: An Anti-Eavesdropping Case-Study</a></h3>
+          <p class="authors">Eduardo Germano da Silva, Luis Augusto Dias Knob, Juliano Araujo Wickboldt, Luciano Paschoal Gaspary, Lisandro Zambenedetti Granville, Alberto Schaeffer-Filho</p>
+          <p class="summary">
+            A POX controller rotates routes between SCADA devices to reduce the share of
+            each substation’s traffic visible on any one monitored link.
+          </p>
+          <ul class="card-links">
+            <li><a href="https://github.com/luisdknob/sdn-scada-multipath">Code</a></li>
+            <li><a href="/projects/im-2015-scada/">Reproduction</a></li>
+            <li><a href="https://doi.org/10.1109/INM.2015.7140289">Paper</a></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Luis Augusto Dias Knob. See each repository for its license.</span>
+    <nav aria-label="Footer">
+      <a href="https://github.com/luisdknob">GitHub</a>
+      <a href="https://orcid.org/0000-0001-7291-7780">ORCID</a>
+      <a href="mailto:l.diasknob@fbk.eu">Email</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing (IC2E 2021)</title>
+<meta name="description" content="IC2E 2021 artifact: FluidC-based placement of container registries on edge networks, with ContainerSim experiments, archived results, and validation scripts.">
+<link rel="canonical" href="https://luisdknob.github.io/projects/ic2e-2021/">
+<meta name="author" content="Luis Augusto Dias Knob">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Luis Augusto Dias Knob">
+<meta property="og:title" content="Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing">
+<meta property="og:description" content="IC2E 2021 reproduction package: FluidC-based placement of container registries on edge networks, with ContainerSim experiments and archived results.">
+<meta property="og:url" content="https://luisdknob.github.io/projects/ic2e-2021/">
+<meta property="og:image" content="https://luisdknob.github.io/assets/og/ic2e-2021.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing">
+<meta name="twitter:description" content="IC2E 2021 reproduction package: FluidC-based placement of container registries on edge networks.">
+<meta name="twitter:image" content="https://luisdknob.github.io/assets/og/ic2e-2021.png">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="/assets/artifacts.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1109/IC2E52221.2021.00029",
+      "name": "Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing",
+      "headline": "Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing",
+      "author": [
+        {"@type": "Person", "name": "Luis Augusto Dias Knob", "sameAs": "https://orcid.org/0000-0001-7291-7780"},
+        {"@type": "Person", "name": "Francescomaria Faticanti"},
+        {"@type": "Person", "name": "Tiago Ferreto"},
+        {"@type": "Person", "name": "Domenico Siracusa"}
+      ],
+      "datePublished": "2021-10-01",
+      "isPartOf": {"@type": "PublicationIssue", "name": "2021 IEEE International Conference on Cloud Engineering (IC2E)"},
+      "pageStart": "147",
+      "pageEnd": "153",
+      "identifier": "10.1109/IC2E52221.2021.00029",
+      "url": "https://doi.org/10.1109/IC2E52221.2021.00029",
+      "abstract": "The use of virtualization techniques, such as containerization, is rapidly changing how the deployment of applications is performed at the network edge. Container images enable fast instantiation and small footprint, but they continue to have hundreds of megabytes and can take several seconds to be downloaded in an edge node. We advocate that the use of well-positioned container registries on the topology can significantly improve the deployment process, and we present a registries placement solution based on a fluid communities algorithm.",
+      "keywords": ["container registry", "edge computing", "container placement", "fluid communities"]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/luisdknob/fluidc-registry-placement",
+      "name": "fluidc-registry-placement",
+      "description": "ContainerSim experiments for the IC2E 2021 paper on community-based placement of container registries on edge networks.",
+      "codeRepository": "https://github.com/luisdknob/fluidc-registry-placement",
+      "programmingLanguage": "Python",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "isBasedOn": {"@id": "https://doi.org/10.1109/IC2E52221.2021.00029"}
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Luis Augusto Dias Knob</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/projects/">Artifacts</a>
+      <a href="/#about">About</a>
+      <a href="https://github.com/luisdknob">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="project">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="/projects/">Artifacts</a> / IC2E 2021</p>
+
+    <header class="project-header">
+      <p class="eyebrow">IC2E 2021 · Research artifact</p>
+      <h1>Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing</h1>
+      <p class="project-authors">Luis Augusto Dias Knob, Francescomaria Faticanti, Tiago Ferreto, Domenico Siracusa</p>
+      <p class="project-venue">2021 IEEE International Conference on Cloud Engineering (IC2E), pp. 147–153 · DOI <a href="https://doi.org/10.1109/IC2E52221.2021.00029">10.1109/IC2E52221.2021.00029</a></p>
+      <ul class="project-links">
+        <li><a href="https://github.com/luisdknob/fluidc-registry-placement">Source code</a></li>
+        <li><a href="https://doi.org/10.1109/IC2E52221.2021.00029">Paper</a></li>
+        <li><a href="https://github.com/luisdknob/fluidc-registry-placement/blob/main/ERRATA.md">Errata</a></li>
+      </ul>
+    </header>
+
+    <div class="prose">
+      <h2>Overview</h2>
+      <p>Container registries can shorten deployments at the edge when placed near the nodes that download the images. The paper compares a community-based placement strategy, using FluidC, with uniform random placement in simulated edge networks.</p>
+
+      <h2>What the artifact contains</h2>
+      <ul>
+        <li><strong>ContainerSim experiments</strong> that compare FluidC registry placement with a uniform random baseline.</li>
+        <li><strong>GARR and synthetic topologies</strong>, 13 container images of 200 MB, and the PESS application schedule for the 70-node GARR network.</li>
+        <li><strong>Recovered registry sets</strong> for the 24 one-hour configurations behind Figure 3. Fresh runs use a fixed seed.</li>
+        <li><strong>Archived reports and original logs</strong> used to rebuild the published figure, plus a validator that compares fresh runs with the archive.</li>
+        <li><strong>Errata</strong> documenting minor corrections and the tie-breaking behavior of the original runs.</li>
+      </ul>
+
+      <h2>Key results</h2>
+      <p>
+        The placement partitions the network into communities and assigns a registry to
+        each community to reduce image download latency. The
+        artifact covers 1, 2, 4, and 8 registries under three scenarios: GARR with a random
+        schedule, GARR with the PESS schedule, and a random topology with a random
+        schedule.
+      </p>
+      <p>
+        On the default branch, all six one-registry configurations matched the archived
+        report records. The original seed and registry order are unknown for the
+        multi-registry runs. The repository’s replay notes show how the fresh runs
+        compare with the archive.
+      </p>
+
+      <h2 id="reproduce">Reproduce</h2>
+      <p>Install the pinned Python stack, then run a ten-minute GARR smoke test with four FluidC registries.</p>
+<pre><code>python3.9 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python scripts/run_experiment.py \
+  --name smoke_garr_random_k4 \
+  --topo data/topologies/garr-topology1 \
+  --workload data/workloads/garr_deadtime_600_random_10min.json \
+  --registries BO1,PA1,NA1,RM2 \
+  --netlimit 0.1 --storage 4800</code></pre>
+      <p>
+        The full 24-configuration replay, the Figure 3 plot, and strict validation commands
+        are in the
+        <a href="https://github.com/luisdknob/fluidc-registry-placement#settings-and-execution">repository README</a>.
+      </p>
+
+      <h2>Cite</h2>
+<pre><code>@inproceedings{knob2021registries,
+  author    = {Dias Knob, Luis Augusto and Faticanti, Francescomaria and
+               Ferreto, Tiago and Siracusa, Domenico},
+  title     = {Community-based Placement of Registries to Speed Up
+               Application Deployment on Edge Computing},
+  booktitle = {2021 IEEE International Conference on Cloud Engineering (IC2E)},
+  year      = {2021},
+  pages     = {147--153},
+  doi       = {10.1109/IC2E52221.2021.00029}
+}</code></pre>
+      <p>A machine-readable <a href="https://github.com/luisdknob/fluidc-registry-placement/blob/main/CITATION.cff">CITATION.cff</a> is available in the repository.</p>
+    </div>
+
+    <nav class="related" aria-label="Related artifacts">
+      <h2>Related artifacts</h2>
+      <ul>
+        <li><span class="venue">ISCC 2021</span><a href="/projects/iscc-2021/">Improving Container Deployment in Edge Computing Using the Infrastructure Aware Scheduling Algorithm</a></li>
+        <li><span class="venue">UCC 2021</span><a href="/projects/ucc-2021/">Enforcing Deployment Latency SLA in Edge Infrastructures through Multi-objective Genetic Scheduler</a></li>
+        <li><span class="venue">IM 2015</span><a href="/projects/im-2015-scada/">Capitalizing on SDN-Based SCADA Systems: An Anti-Eavesdropping Case-Study</a></li>
+      </ul>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Luis Augusto Dias Knob. See each repository for its license.</span>
+    <nav aria-label="Footer">
+      <a href="https://github.com/luisdknob">GitHub</a>
+      <a href="https://orcid.org/0000-0001-7291-7780">ORCID</a>
+      <a href="mailto:l.diasknob@fbk.eu">Email</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
