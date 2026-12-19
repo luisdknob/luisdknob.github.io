@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SDEFIX: Elephant-flow detection and mitigation · NOMS 2016 and ISCC 2017</title>
+<meta name="description" content="SDEFIX research artifacts for elephant-flow detection and mitigation at software-defined Internet exchange points, with archived measurements and Mininet experiments.">
+<link rel="canonical" href="https://luisdknob.github.io/projects/OS-AI/sdefix/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Luis Augusto Dias Knob">
+<meta property="og:title" content="SDEFIX: Elephant-flow detection and mitigation">
+<meta property="og:description" content="Archived measurements and reconstructed Mininet experiments for the NOMS 2016 and ISCC 2017 papers.">
+<meta property="og:url" content="https://luisdknob.github.io/projects/OS-AI/sdefix/">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="/assets/artifacts.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "SDEFIX",
+  "description": "Reproduction artifacts for elephant-flow detection and mitigation at SDN-based Internet exchange points.",
+  "url": "https://luisdknob.github.io/projects/OS-AI/sdefix/",
+  "codeRepository": "https://github.com/luisdknob/sdefix",
+  "programmingLanguage": "Python",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "citation": [
+    "https://doi.org/10.1109/NOMS.2016.7502792",
+    "https://doi.org/10.1109/ISCC.2017.8024712"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Luis Augusto Dias Knob</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/projects/OS-AI/">Open Science with AI</a>
+      <a href="/#publications">Publications</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="project">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="/projects/OS-AI/">Open Science with AI</a> / SDEFIX</p>
+
+    <header class="project-header">
+      <p class="eyebrow">NOMS 2016 · ISCC 2017</p>
+      <h1>SDEFIX: Elephant-flow detection and mitigation</h1>
+      <p class="project-authors">Luis Augusto Dias Knob, Rafael Pereira Esteves, Lisandro Zambenedetti Granville, Liane Margarida Rockenbach Tarouco</p>
+      <ul class="project-links">
+        <li><a href="https://github.com/luisdknob/sdefix">Source code and data</a></li>
+        <li><a href="#reproduce">Reproduce</a></li>
+        <li><a href="https://github.com/luisdknob/sdefix/blob/main/ERRATA.md">Errata</a></li>
+      </ul>
+    </header>
+
+    <div class="prose">
+      <h2>Overview</h2>
+      <p>
+        SDEFIX studies how to identify large traffic flows at software-defined Internet
+        exchange points and reduce their impact by rerouting them. The NOMS paper
+        examines flow identification using sFlow and OpenFlow. The ISCC paper evaluates
+        how choosing an alternative path redistributes traffic.
+      </p>
+
+      <h2>Papers</h2>
+      <ul>
+        <li><a href="https://doi.org/10.1109/NOMS.2016.7502792">SDEFIX — Identifying Elephant Flows in SDN-Based IXP Networks</a> · IEEE/IFIP NOMS 2016</li>
+        <li><a href="https://doi.org/10.1109/ISCC.2017.8024712">Mitigating Elephant Flows in SDN-Based IXP Networks</a> · IEEE ISCC 2017</li>
+      </ul>
+
+      <h2>What survived and what was reconstructed</h2>
+      <p>
+        The repository includes the recovered OpenFlow controller and original measurement
+        files, with checksums. The original dashboard and traffic scripts were unavailable.
+        I used AI to help reconstruct the collector, flow-identification and rerouting
+        code, and Mininet experiment runners. AI also helped port the reconstruction to
+        Python 3 and OS-Ken.
+      </p>
+      <p>
+        The archived files document the original measurements. New runs check flow-path
+        coverage and traffic redistribution under the reconstructed workloads. Timing
+        and resource use depend on the environment. The errata record corrections to
+        the reported traffic rate and repetition counts.
+      </p>
+
+      <h2 id="reproduce">Reproduce</h2>
+      <p>
+        The <a href="https://github.com/luisdknob/sdefix/blob/main/RUNBOOK.md">Ryu runbook</a>
+        uses the paper-era stack. The <a href="https://github.com/luisdknob/sdefix/blob/os-ken/RUNBOOK.md">OS-Ken runbook</a>
+        covers the Python 3 port. The <a href="https://github.com/luisdknob/sdefix/blob/main/results/README.md">experiment index</a>
+        explains what each runner checks and points to the archived measurements.
+      </p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Luis Augusto Dias Knob. See the repository for license details.</span>
+  </div>
+</footer>
+</body>
+</html>

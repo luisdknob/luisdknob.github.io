@@ -180,6 +180,14 @@ a:focus-visible {
   padding-block: 1rem 4rem;
 }
 
+.artifact-method {
+  padding-bottom: 1rem;
+}
+
+.artifact-method .prose {
+  padding-top: 0;
+}
+
 .section-head {
   display: flex;
   align-items: baseline;

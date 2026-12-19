@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capitalizing on SDN-Based SCADA Systems: An Anti-Eavesdropping Case-Study (IM 2015)</title>
+<meta name="description" content="IM 2015 artifact: a POX multipath controller and Mininet/Modbus-TCP testbed for SDN-based SCADA anti-eavesdropping experiments.">
+<link rel="canonical" href="https://luisdknob.github.io/projects/OS-AI/im-2015-scada/">
+<meta name="author" content="Luis Augusto Dias Knob">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Luis Augusto Dias Knob">
+<meta property="og:title" content="Capitalizing on SDN-Based SCADA Systems: An Anti-Eavesdropping Case-Study">
+<meta property="og:description" content="IM 2015 reproduction package: a POX multipath controller and Mininet/Modbus-TCP testbed for SDN-based SCADA anti-eavesdropping.">
+<meta property="og:url" content="https://luisdknob.github.io/projects/OS-AI/im-2015-scada/">
+<meta property="og:image" content="https://luisdknob.github.io/assets/og/im-2015-scada.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Capitalizing on SDN-Based SCADA Systems: An Anti-Eavesdropping Case-Study">
+<meta name="twitter:description" content="IM 2015 reproduction package: a POX multipath controller and Mininet/Modbus-TCP testbed for SDN-based SCADA anti-eavesdropping.">
+<meta name="twitter:image" content="https://luisdknob.github.io/assets/og/im-2015-scada.png">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="/assets/artifacts.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1109/INM.2015.7140289",
+      "name": "Capitalizing on SDN-Based SCADA Systems: An Anti-Eavesdropping Case-Study",
+      "headline": "Capitalizing on SDN-Based SCADA Systems: An Anti-Eavesdropping Case-Study",
+      "author": [
+        {"@type": "Person", "name": "Eduardo Germano da Silva"},
+        {"@type": "Person", "name": "Luis Augusto Dias Knob", "sameAs": "https://orcid.org/0000-0001-7291-7780"},
+        {"@type": "Person", "name": "Juliano Araujo Wickboldt"},
+        {"@type": "Person", "name": "Luciano Paschoal Gaspary"},
+        {"@type": "Person", "name": "Lisandro Zambenedetti Granville"},
+        {"@type": "Person", "name": "Alberto Schaeffer-Filho"}
+      ],
+      "datePublished": "2015-05-01",
+      "isPartOf": {"@type": "PublicationIssue", "name": "2015 IFIP/IEEE International Symposium on Integrated Network Management (IM)"},
+      "pageStart": "165",
+      "pageEnd": "173",
+      "identifier": "10.1109/INM.2015.7140289",
+      "url": "https://doi.org/10.1109/INM.2015.7140289",
+      "abstract": "We investigate the use of SDN to assist in the modernization of SCADA systems. We designed a mechanism that aims to prevent an eavesdropper from fully capturing communication flows between SCADA components. The mechanism was implemented as an SDN application that uses multipath routing, which relies on SDN features to frequently modify communication routes between SCADA devices.",
+      "keywords": ["software-defined networking", "SCADA", "smart grid", "multipath routing", "network security"]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/luisdknob/sdn-scada-multipath",
+      "name": "sdn-scada-multipath",
+      "description": "POX multipath controller and Mininet/Modbus-TCP testbed for the IM 2015 paper on SDN-based SCADA anti-eavesdropping.",
+      "codeRepository": "https://github.com/luisdknob/sdn-scada-multipath",
+      "programmingLanguage": ["Python", "Shell"],
+      "isBasedOn": {"@id": "https://doi.org/10.1109/INM.2015.7140289"}
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Luis Augusto Dias Knob</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/projects/OS-AI/">Artifacts</a>
+      <a href="/#about">About</a>
+      <a href="https://github.com/luisdknob">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="project">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="/projects/OS-AI/">Artifacts</a> / IM 2015</p>
+
+    <header class="project-header">
+      <p class="eyebrow">IM 2015 · Research artifact</p>
+      <h1>Capitalizing on SDN-Based SCADA Systems: An Anti-Eavesdropping Case-Study</h1>
+      <p class="project-authors">Eduardo Germano da Silva, Luis Augusto Dias Knob, Juliano Araujo Wickboldt, Luciano Paschoal Gaspary, Lisandro Zambenedetti Granville, Alberto Schaeffer-Filho</p>
+      <p class="project-venue">2015 IFIP/IEEE International Symposium on Integrated Network Management (IM), pp. 165–173 · DOI <a href="https://doi.org/10.1109/INM.2015.7140289">10.1109/INM.2015.7140289</a></p>
+      <ul class="project-links">
+        <li><a href="https://github.com/luisdknob/sdn-scada-multipath">Source code</a></li>
+        <li><a href="https://github.com/luisdknob/sdn-scada-multipath/tree/reproduction">Reproduction branch</a></li>
+        <li><a href="https://doi.org/10.1109/INM.2015.7140289">Paper</a></li>
+      </ul>
+    </header>
+
+    <div class="prose">
+      <h2>Overview</h2>
+      <p>The paper studies whether rotating routes in a software-defined SCADA network reduces the share of a substation’s traffic observable from a single link. The reconstruction compares single-path and multipath forwarding in a virtual testbed.</p>
+
+      <h2>What the artifact contains</h2>
+      <ul>
+        <li><strong>The POX multipath controller</strong> (<code>code/graphcontrol.py</code>) that rotates routes between SCADA devices.</li>
+        <li><strong>The Mininet topology and configuration</strong> (<code>code/topo-mesh.py</code>) from the paper-era setup.</li>
+        <li><strong>The original source ZIP</strong> with the bytes and modification times recorded on the surviving copies, checked by <code>MANIFEST.sha256</code>.</li>
+        <li><strong>A runnable reconstruction</strong> on the <code>reproduction</code> branch: experiment runner, ten-host Mininet scenario, synthetic Modbus/TCP workload, and analyzer.</li>
+        <li><strong>Pilot results</strong> for the single-path and multipath cases, with per-substation and per-link exposure counts.</li>
+      </ul>
+
+      <div class="callout">
+        <p>
+          The default <code>main</code> branch preserves the archived controller and
+          topology. The <code>reproduction</code> branch contains the reconstructed runner
+          and the scenario used for the fresh measurements below.
+        </p>
+      </div>
+
+      <h2>Key results</h2>
+      <p>
+        Nine substations send register data to the master every 15 seconds. The analyzer
+        reports the largest share of each substation's register data and TCP traffic
+        visible on any one monitored link near the master station. Repeated transmissions
+        of the same register data count once per link.
+      </p>
+      <table class="results">
+        <thead>
+          <tr><th scope="col">Measurement</th><th scope="col">A · Single path</th><th scope="col">C · Multipath</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Completed Modbus/TCP reports</td><td>72/72</td><td>72/72</td></tr>
+          <tr><td>Register data visible on the busiest link per substation</td><td>100%</td><td>50%</td></tr>
+          <tr><td>TCP packets visible on the busiest link per substation</td><td>100%</td><td>72.81–75.22%</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Table II of the paper reports 75% TCP packet exposure on the busiest link with
+        multipath. The pilot supports the paper's conclusion that rotating paths reduces
+        what a single link can see. The default pair runs for 120 seconds per case on
+        unshaped virtual links; the paper specifies 600 seconds and 10 Gb/s links.
+      </p>
+
+      <h2 id="reproduce">Reproduce</h2>
+      <p>
+        Use a dedicated x86-64 Ubuntu 14.04 guest with Python 2.7, Open vSwitch kernel
+        datapath support, and network namespaces. Start from the reconstruction branch.
+      </p>
+<pre><code>git clone --branch reproduction https://github.com/luisdknob/sdn-scada-multipath.git
+cd sdn-scada-multipath
+bash scripts/fetch_dependencies.sh
+bash scripts/prepare.sh
+sudo bash scripts/run.sh modbus-pilot</code></pre>
+      <p>Copy the run directory to a machine with Python 3.10 or later for analysis.</p>
+<pre><code>python3 scripts/analyze.py runs/modbus-pilot/baseline runs/modbus-pilot/multipath</code></pre>
+      <p>
+        The run directory contains packet captures, client logs, and received register
+        data. Full setup and offline instructions are in the
+        <a href="https://github.com/luisdknob/sdn-scada-multipath/blob/reproduction/README.md">reproduction README</a>.
+      </p>
+
+      <h2>Cite</h2>
+<pre><code>@inproceedings{silva2015capitalizing,
+  author    = {da Silva, Eduardo Germano and Dias Knob, Luis Augusto and
+               Wickboldt, Juliano Araujo and Gaspary, Luciano Paschoal and
+               Granville, Lisandro Zambenedetti and Schaeffer-Filho, Alberto},
+  title     = {Capitalizing on {SDN}-Based {SCADA} Systems:
+               An Anti-Eavesdropping Case-Study},
+  booktitle = {2015 IFIP/IEEE International Symposium on Integrated
+               Network Management (IM)},
+  year      = {2015},
+  pages     = {165--173},
+  doi       = {10.1109/INM.2015.7140289}
+}</code></pre>
+      <p>A machine-readable <a href="https://github.com/luisdknob/sdn-scada-multipath/blob/main/CITATION.cff">CITATION.cff</a> is available in the repository.</p>
+    </div>
+
+    <nav class="related" aria-label="Related artifacts">
+      <h2>Related artifacts</h2>
+      <ul>
+        <li><span class="venue">IC2E 2021</span><a href="/projects/OS-AI/ic2e-2021/">Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing</a></li>
+        <li><span class="venue">ISCC 2021</span><a href="/projects/OS-AI/iscc-2021/">Improving Container Deployment in Edge Computing Using the Infrastructure Aware Scheduling Algorithm</a></li>
+        <li><span class="venue">UCC 2021</span><a href="/projects/OS-AI/ucc-2021/">Enforcing Deployment Latency SLA in Edge Infrastructures through Multi-objective Genetic Scheduler</a></li>
+        <li><span class="venue">NOMS 2016 · ISCC 2017</span><a href="/projects/OS-AI/sdefix/">SDEFIX: Elephant-flow detection and mitigation</a></li>
+      </ul>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Luis Augusto Dias Knob. See each repository for its license.</span>
+    <nav aria-label="Footer">
+      <a href="https://github.com/luisdknob">GitHub</a>
+      <a href="https://orcid.org/0000-0001-7291-7780">ORCID</a>
+      <a href="mailto:l.diasknob@fbk.eu">Email</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
