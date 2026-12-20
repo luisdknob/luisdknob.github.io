@@ -94,18 +94,9 @@
       <h2>Overview</h2>
       <p>The paper studies whether rotating routes in a software-defined SCADA network reduces the share of a substation’s traffic observable from a single link. The reconstruction compares single-path and multipath forwarding in a virtual testbed.</p>
 
-      <h2>What the artifact contains</h2>
-      <ul>
-        <li><strong>The POX multipath controller</strong> (<code>code/graphcontrol.py</code>) that rotates routes between SCADA devices.</li>
-        <li><strong>The Mininet topology and configuration</strong> (<code>code/topo-mesh.py</code>) from the paper-era setup.</li>
-        <li><strong>The original source ZIP</strong> with the bytes and modification times recorded on the surviving copies, checked by <code>MANIFEST.sha256</code>.</li>
-        <li><strong>A runnable reconstruction</strong> on the <code>reproduction</code> branch: experiment runner, ten-host Mininet scenario, synthetic Modbus/TCP workload, and analyzer.</li>
-        <li><strong>Pilot results</strong> for the single-path and multipath cases, with per-substation and per-link exposure counts.</li>
-      </ul>
-
-      <div class="callout">
-        <p>The default <code>main</code> branch preserves the archived controller and topology. The <code>reproduction</code> branch contains the reconstructed runner and the scenario used for the fresh measurements below.</p>
-      </div>
+      <h2>Code and data</h2>
+      <p>The <a href="https://github.com/luisdknob/sdn-scada-multipath/blob/main/archive/im2015-original-source.zip">original source archive</a> preserves the POX controller and Mininet topology from the paper. The <a href="https://github.com/luisdknob/sdn-scada-multipath/blob/main/MANIFEST.sha256">SHA-256 manifest</a> records the checksum for the archive.</p>
+      <p>I used AI to help recreate the experiment runner, the ten-host Mininet scenario, and a synthetic Modbus/TCP workload. I also used it to adapt Mininet for newer kernel interface names. The runnable reconstruction and its pilot results are on the reproduction branch.</p>
 
       <h2>Key results</h2>
       <p>Nine substations send register data to the master every 15 seconds. The analyzer reports the largest share of each substation's register data and TCP traffic visible on any one monitored link near the master station. Repeated transmissions of the same register data count once per link.</p>

@@ -90,15 +90,9 @@
       <h2>Overview</h2>
       <p>The paper evaluates Infrastructure Aware, a container scheduler that considers available bandwidth and each node’s download queue. The simulations compare it with Kube-scheduler, Image Locality, and Layer Locality.</p>
 
-      <h2>What the artifact contains</h2>
-      <ul>
-        <li><strong>Four scheduler configurations</strong> for ContainerSim: Kube-scheduler, Image Locality, Layer Locality, and Infrastructure Aware.</li>
-        <li><strong>The 197-node Ipê topology</strong>, 24 Docker Hub images, 350 applications, and 1,250 application replicas.</li>
-        <li><strong>Scenario files and scheduler weights</strong>, including the final Layer Locality and Infrastructure Aware parameters.</li>
-        <li><strong>Archived layer timings, replica provision times, cache counts, and host occupation</strong> from the four runs reported in the paper.</li>
-        <li><strong>A validator and a CDF plotter</strong> that recalculate Table II and regenerate Figure 2.</li>
-        <li><strong>Errata and source provenance notes</strong> describing the compatibility adjustments in the runnable copy.</li>
-      </ul>
+      <h2>Code and data</h2>
+      <p>The <a href="https://github.com/luisdknob/infrastructure-aware-edge-scheduling/blob/main/archive/iscc-original-source.zip">original source archive</a> contains the simulator, scenario files, and analysis scripts. The original reports and logs include the timing, cache, storage, and host occupation data from the four runs in the paper. The <a href="https://github.com/luisdknob/infrastructure-aware-edge-scheduling/blob/main/MANIFEST.sha256">SHA-256 manifest</a> records checksums for the source archive, log archive, and reports.</p>
+      <p>I used AI to help prepare a runnable copy, fix minor execution issues, and check the code and results against the paper. The package includes the four scheduler configurations and their weights, the 197-node Ipê topology and its workloads, a validator for Table II, and a plotter for Figure 2.</p>
 
       <h2>Key results</h2>
       <p>Infrastructure Aware uses the download queue and the bandwidth available at each candidate node to score placement decisions. In the archived runs, mean provision time was 13.47 s with Infrastructure Aware, 28.03 s with Kube-scheduler, and 22.20 s with Layer Locality.</p>

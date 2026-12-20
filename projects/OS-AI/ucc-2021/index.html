@@ -92,15 +92,9 @@
       <h2>Overview</h2>
       <p>The paper evaluates DLSLA, a genetic scheduler that selects a node and can reorder its download queue to meet application deployment deadlines. The simulations compare how often each scheduler misses the deadline and how late those deployments are.</p>
 
-      <h2>What the artifact contains</h2>
-      <ul>
-        <li><strong>DLSLA and the two baselines</strong> (Kube-scheduler and Infrastructure Aware) for ContainerSim, on the 197-node Ipê topology with 24 Docker Hub images.</li>
-        <li><strong>Three SLA distributions</strong>: Random (30–150 s), Normal (30/60/90/120/150 s), and a fixed 60 s deadline for every application.</li>
-        <li><strong>Original seed lists</strong> and the archived run reports with timing JSON and host-occupation CSV files.</li>
-        <li><strong>A validator</strong> that compares the included run summaries with the printed SLA and latency values.</li>
-        <li><strong>Corrected Table 3 analysis</strong> in the <code>analysis-fixed</code> branch, with the commands used to recompute its values.</li>
-        <li><strong>An <code>archive-replay</code> branch</strong> that uses the original seeds and recovered layer order to reproduce the tested runs.</li>
-      </ul>
+      <h2>Code and data</h2>
+      <p>The <a href="https://github.com/luisdknob/dlsla-edge-scheduling/blob/main/archive/ucc-original-source.zip">original source archive</a> contains the simulator, the analysis scripts, and the scenario files. The original run reports include timing and host occupation records, and the archive preserves the original seeds. The <a href="https://github.com/luisdknob/dlsla-edge-scheduling/blob/main/MANIFEST.sha256">SHA-256 manifest</a> records checksums for the source and report archives.</p>
+      <p>I used AI to help prepare a runnable copy, fix minor execution issues, and check the code and results against the paper. The package includes DLSLA and the two baselines for the three deadline distributions, a validator, and separate branches for recalculating Table 3 and replaying runs with the original seeds and recovered layer order.</p>
 
       <h2>Key results</h2>
       <p>DLSLA selects an edge node and can reorder its download queue to meet the application’s deadline. The paper reports fewer missed deadlines and less average lateness than Kube-scheduler and Infrastructure Aware.</p>

@@ -93,14 +93,9 @@
       <h2>Overview</h2>
       <p>Container registries can shorten deployments at the edge when placed near the nodes that download the images. The paper compares a community-based placement strategy, using FluidC, with uniform random placement in simulated edge networks.</p>
 
-      <h2>What the artifact contains</h2>
-      <ul>
-        <li><strong>ContainerSim experiments</strong> that compare FluidC registry placement with a uniform random baseline.</li>
-        <li><strong>GARR and synthetic topologies</strong>, 13 container images of 200 MB, and the PESS application schedule for the 70-node GARR network.</li>
-        <li><strong>Recovered registry sets</strong> for the 24 one-hour configurations behind Figure 3. Fresh runs use a fixed seed.</li>
-        <li><strong>Archived reports and original logs</strong> used to rebuild the published figure, plus a validator that compares fresh runs with the archive.</li>
-        <li><strong>Errata</strong> documenting minor corrections and the tie-breaking behavior of the original runs.</li>
-      </ul>
+      <h2>Code and data</h2>
+      <p>The <a href="https://github.com/luisdknob/fluidc-registry-placement/blob/main/archive/ic2e-original-source.zip">original source archive</a> contains the ContainerSim implementation, recovered solver copies, and the script used to plot Figure 3. The original timing reports and simulator logs are also available. The <a href="https://github.com/luisdknob/fluidc-registry-placement/blob/main/MANIFEST.sha256">SHA-256 manifest</a> records checksums for both archives and the timing reports.</p>
+      <p>I used AI to help prepare a runnable copy, fix minor execution issues, and check the code and results against the paper. The package includes the GARR and synthetic topologies, the PESS schedule, the recovered registry sets for the 24 configurations, and a validator that compares fresh runs with the archived reports.</p>
 
       <h2>Key results</h2>
       <p>The placement partitions the network into communities and assigns a registry to each community to reduce image download latency. The artifact covers 1, 2, 4, and 8 registries under three scenarios: GARR with a random schedule, GARR with the PESS schedule, and a random topology with a random schedule.</p>
