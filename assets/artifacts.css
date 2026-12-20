@@ -159,7 +159,6 @@ a:focus-visible {
 }
 
 .hero h1 {
-  max-width: 18ch;
   margin: 0;
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
   font-size: clamp(2.4rem, 5.4vw, 3.7rem);
@@ -169,7 +168,6 @@ a:focus-visible {
 }
 
 .lead {
-  max-width: 62ch;
   margin: 1.6rem 0 0;
   color: var(--muted);
   font-size: 1.13rem;
@@ -373,7 +371,6 @@ a:focus-visible {
 }
 
 .project-header {
-  max-width: 800px;
   padding-bottom: 2.25rem;
   border-bottom: 1px solid var(--line);
 }
@@ -423,7 +420,6 @@ a:focus-visible {
 }
 
 .prose {
-  max-width: 760px;
   padding-top: 2.25rem;
 }
 
@@ -540,7 +536,6 @@ li code {
 }
 
 .related {
-  max-width: 760px;
   margin-top: 3.5rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--line);

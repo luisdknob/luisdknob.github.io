@@ -101,12 +101,7 @@
       </ul>
 
       <h2>Key results</h2>
-      <p>
-        Infrastructure Aware uses the download queue and the bandwidth available at each
-        candidate node to score placement decisions. In the archived runs, mean provision
-        time was 13.47 s with Infrastructure Aware, 28.03 s with Kube-scheduler, and
-        22.20 s with Layer Locality.
-      </p>
+      <p>Infrastructure Aware uses the download queue and the bandwidth available at each candidate node to score placement decisions. In the archived runs, mean provision time was 13.47 s with Infrastructure Aware, 28.03 s with Kube-scheduler, and 22.20 s with Layer Locality.</p>
       <table class="results">
         <caption class="sr-only">Scenario summary</caption>
         <thead>
@@ -119,13 +114,7 @@
           <tr><td>Infrastructure Aware</td><td>LeastCongestedNodePriority</td></tr>
         </tbody>
       </table>
-      <p>
-        The recalculated Table II is available as
-        <a href="https://github.com/luisdknob/infrastructure-aware-edge-scheduling/blob/main/expected/TABLE_II.md">expected/TABLE_II.md</a>.
-        The original runs used a random function without a fixed seed, so fresh runs can
-        place containers on different nodes and produce different deployment times. The
-        replay notes compare a fresh run with the archive.
-      </p>
+      <p>The recalculated Table II is available as <a href="https://github.com/luisdknob/infrastructure-aware-edge-scheduling/blob/main/expected/TABLE_II.md">expected/TABLE_II.md</a>. The original runs used a random function without a fixed seed, so fresh runs can place containers on different nodes and produce different deployment times. The replay notes compare a fresh run with the archive.</p>
 
       <h2 id="reproduce">Reproduce</h2>
       <p>Install the pinned Python stack and run the four scenarios with one worker and seed 1.</p>
@@ -135,11 +124,7 @@ pip install -r requirements.txt
 python scripts/run_all.py --workers 1 --seed 1
 python scripts/validate.py
 python scripts/plot_cdf.py</code></pre>
-      <p>
-        By default, the validator recalculates Table II from the archived reports and the
-        plotter uses those reports to regenerate <code>fig2.png</code>. Full instructions are in the
-        <a href="https://github.com/luisdknob/infrastructure-aware-edge-scheduling#settings-and-execution">repository README</a>.
-      </p>
+      <p>By default, the validator recalculates Table II from the archived reports and the plotter uses those reports to regenerate <code>fig2.png</code>. Full instructions are in the <a href="https://github.com/luisdknob/infrastructure-aware-edge-scheduling#settings-and-execution">repository README</a>.</p>
 
       <h2>Cite</h2>
 <pre><code>@inproceedings{knob2021iscc,

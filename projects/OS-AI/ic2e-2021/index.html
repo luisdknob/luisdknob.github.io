@@ -103,19 +103,8 @@
       </ul>
 
       <h2>Key results</h2>
-      <p>
-        The placement partitions the network into communities and assigns a registry to
-        each community to reduce image download latency. The
-        artifact covers 1, 2, 4, and 8 registries under three scenarios: GARR with a random
-        schedule, GARR with the PESS schedule, and a random topology with a random
-        schedule.
-      </p>
-      <p>
-        On the default branch, all six one-registry configurations matched the archived
-        report records. The original seed and registry order are unknown for the
-        multi-registry runs. The repository’s replay notes show how the fresh runs
-        compare with the archive.
-      </p>
+      <p>The placement partitions the network into communities and assigns a registry to each community to reduce image download latency. The artifact covers 1, 2, 4, and 8 registries under three scenarios: GARR with a random schedule, GARR with the PESS schedule, and a random topology with a random schedule.</p>
+      <p>On the default branch, all six one-registry configurations matched the archived report records. The original seed and registry order are unknown for the multi-registry runs. The repository’s replay notes show how the fresh runs compare with the archive.</p>
 
       <h2 id="reproduce">Reproduce</h2>
       <p>Install the pinned Python stack, then run a ten-minute GARR smoke test with four FluidC registries.</p>
@@ -128,11 +117,7 @@ python scripts/run_experiment.py \
   --workload data/workloads/garr_deadtime_600_random_10min.json \
   --registries BO1,PA1,NA1,RM2 \
   --netlimit 0.1 --storage 4800</code></pre>
-      <p>
-        The full 24-configuration replay, the Figure 3 plot, and strict validation commands
-        are in the
-        <a href="https://github.com/luisdknob/fluidc-registry-placement#settings-and-execution">repository README</a>.
-      </p>
+      <p>The full 24-configuration replay, the Figure 3 plot, and strict validation commands are in the <a href="https://github.com/luisdknob/fluidc-registry-placement#settings-and-execution">repository README</a>.</p>
 
       <h2>Cite</h2>
 <pre><code>@inproceedings{knob2021registries,

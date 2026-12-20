@@ -103,11 +103,7 @@
       </ul>
 
       <h2>Key results</h2>
-      <p>
-        DLSLA selects an edge node and can reorder its download queue to meet the
-        application’s deadline. The paper reports fewer missed deadlines and less average
-        lateness than Kube-scheduler and Infrastructure Aware.
-      </p>
+      <p>DLSLA selects an edge node and can reorder its download queue to meet the application’s deadline. The paper reports fewer missed deadlines and less average lateness than Kube-scheduler and Infrastructure Aware.</p>
       <table class="results">
         <thead>
           <tr><th scope="col">Scenario</th><th scope="col">Deployment deadline</th></tr>
@@ -118,12 +114,7 @@
           <tr><td>60 seconds</td><td>60 s for every application</td></tr>
         </tbody>
       </table>
-      <p>
-        The archive preserves the original seeds. A fresh run with the same seed can still
-        produce different results because UUID generation and the order in which layers are
-        processed also affect the simulation. The errata explains which runs contributed to
-        each block of the published table.
-      </p>
+      <p>The archive preserves the original seeds. A fresh run with the same seed can still produce different results because UUID generation and the order in which layers are processed also affect the simulation. The errata explains which runs contributed to each block of the published table.</p>
 
       <h2 id="reproduce">Reproduce</h2>
       <p>Install the pinned Python stack and run the first saved seed for each scheduler in the Random scenario.</p>
@@ -132,10 +123,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 python scripts/run_all.py --set random --limit 1
 python scripts/validate.py</code></pre>
-      <p>
-        Full instructions for all scenarios are in the
-        <a href="https://github.com/luisdknob/dlsla-edge-scheduling#settings-and-execution">repository README</a>.
-      </p>
+      <p>Full instructions for all scenarios are in the <a href="https://github.com/luisdknob/dlsla-edge-scheduling#settings-and-execution">repository README</a>.</p>
 
       <h2>Cite</h2>
 <pre><code>@inproceedings{knob2021ucc,

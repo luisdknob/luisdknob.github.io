@@ -104,20 +104,11 @@
       </ul>
 
       <div class="callout">
-        <p>
-          The default <code>main</code> branch preserves the archived controller and
-          topology. The <code>reproduction</code> branch contains the reconstructed runner
-          and the scenario used for the fresh measurements below.
-        </p>
+        <p>The default <code>main</code> branch preserves the archived controller and topology. The <code>reproduction</code> branch contains the reconstructed runner and the scenario used for the fresh measurements below.</p>
       </div>
 
       <h2>Key results</h2>
-      <p>
-        Nine substations send register data to the master every 15 seconds. The analyzer
-        reports the largest share of each substation's register data and TCP traffic
-        visible on any one monitored link near the master station. Repeated transmissions
-        of the same register data count once per link.
-      </p>
+      <p>Nine substations send register data to the master every 15 seconds. The analyzer reports the largest share of each substation's register data and TCP traffic visible on any one monitored link near the master station. Repeated transmissions of the same register data count once per link.</p>
       <table class="results">
         <thead>
           <tr><th scope="col">Measurement</th><th scope="col">A · Single path</th><th scope="col">C · Multipath</th></tr>
@@ -128,18 +119,10 @@
           <tr><td>TCP packets visible on the busiest link per substation</td><td>100%</td><td>72.81–75.22%</td></tr>
         </tbody>
       </table>
-      <p>
-        Table II of the paper reports 75% TCP packet exposure on the busiest link with
-        multipath. The pilot supports the paper's conclusion that rotating paths reduces
-        what a single link can see. The default pair runs for 120 seconds per case on
-        unshaped virtual links; the paper specifies 600 seconds and 10 Gb/s links.
-      </p>
+      <p>Table II of the paper reports 75% TCP packet exposure on the busiest link with multipath. The pilot supports the paper's conclusion that rotating paths reduces what a single link can see. The default pair runs for 120 seconds per case on unshaped virtual links; the paper specifies 600 seconds and 10 Gb/s links.</p>
 
       <h2 id="reproduce">Reproduce</h2>
-      <p>
-        Use a dedicated x86-64 Ubuntu 14.04 guest with Python 2.7, Open vSwitch kernel
-        datapath support, and network namespaces. Start from the reconstruction branch.
-      </p>
+      <p>Use a dedicated x86-64 Ubuntu 14.04 guest with Python 2.7, Open vSwitch kernel datapath support, and network namespaces. Start from the reconstruction branch.</p>
 <pre><code>git clone --branch reproduction https://github.com/luisdknob/sdn-scada-multipath.git
 cd sdn-scada-multipath
 bash scripts/fetch_dependencies.sh
@@ -147,11 +130,7 @@ bash scripts/prepare.sh
 sudo bash scripts/run.sh modbus-pilot</code></pre>
       <p>Copy the run directory to a machine with Python 3.10 or later for analysis.</p>
 <pre><code>python3 scripts/analyze.py runs/modbus-pilot/baseline runs/modbus-pilot/multipath</code></pre>
-      <p>
-        The run directory contains packet captures, client logs, and received register
-        data. Full setup and offline instructions are in the
-        <a href="https://github.com/luisdknob/sdn-scada-multipath/blob/reproduction/README.md">reproduction README</a>.
-      </p>
+      <p>The run directory contains packet captures, client logs, and received register data. Full setup and offline instructions are in the <a href="https://github.com/luisdknob/sdn-scada-multipath/blob/reproduction/README.md">reproduction README</a>.</p>
 
       <h2>Cite</h2>
 <pre><code>@inproceedings{silva2015capitalizing,
